@@ -129,4 +129,7 @@ IN THIS SESSION I WRITE MY README FILL MY BOM CSV AND ASLO RECHECK ALL THINGS
 
 **0.87h**
 
+Work session
+So in this session i added a buzzer and two mx switches and fully customized the firmwer into 2 modes and one status bar but unfotunatly it has some glitch to record it suddebly stop recording
+
 [Timelapse](https://lookout.hackclub.com/api/media/2c52bcc0-4328-45cb-8a99-33a308029a14/video.mp4)
