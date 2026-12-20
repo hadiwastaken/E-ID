@@ -1,5 +1,6 @@
 # E-ID
-<img width="1014" height="888" alt="E-ID(3D VIEW NEW)PIC" src="https://github.com/user-attachments/assets/f63842b2-294b-49d4-99bf-6db675d6f83a" />
+<img width="898" height="979" alt="E-ID(PCB)" src="https://github.com/user-attachments/assets/fb1caa05-4d05-4ef7-b495-60ea2f1a9ba1" />
+
 
 **WHAT IS IT**
 *SO BASICALLY THIS IS A BADGE OR ID IN A DIGITAL CARD BASICALLY I BUILD THIS MAINLY O UNDERSTAND PCB WORKING AND FOR FIRMWARE I REALLY AMDE IT SIMPLE BECUZ I WANT TO UNDERSTAND FIRMWARE I AM NOT FIMILAR WITH CODE .
@@ -13,13 +14,9 @@
 * ALSO SOME COOL STICKER ON PCB .
 **IMAGES**
 *PCB EDITOR VIEW:
-<img width="871" height="782" alt="E-ID(PCBNEW)PIC" src="https://github.com/user-attachments/assets/d7821323-1c84-4a60-80c2-740e1d893f2c" />
-
+<img width="567" height="633" alt="E-ID(PCB EDITOR)" src="https://github.com/user-attachments/assets/285d841f-cf72-479e-8809-3cc402fb8c91" />
 *SCHEMATICS:
-<img width="1435" height="881" alt="schematics of e-id " src="https://github.com/user-attachments/assets/28d64db0-a810-46e7-9a03-9e7d99bd2023" />
+<img width="1251" height="731" alt="E-ID(sch pic)" src="https://github.com/user-attachments/assets/aeaea84d-985e-4e46-828c-b9b3b15a8b22" />
 *DRC ERRORS:
-<img width="1920" height="1080" alt="drc" src="https://github.com/user-attachments/assets/c430acfb-cf5a-4e93-89c6-c775a040ba1f" />
-
-
-
+<img width="712" height="589" alt="E-ID(CHECK)" src="https://github.com/user-attachments/assets/776f539b-1e33-4b63-8333-45da15e704db" />
 
