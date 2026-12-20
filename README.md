@@ -8,10 +8,16 @@
 **FEATURES**
 * IT INCLUDE A ESP-32 WROOM 32D DEVELOPMENT BOARD WHICH HAS A BUILT IN WIFI AND USB C CABLE.
 * I USE A ST7789 TFT DISPLAY WHICH IS A GOOOD AND CHEAP OPTION
-* I ALSO MADE A PCB FOR PERMANENT WIRING.
+* It is  MADE of a  Perf board FOR PERMANENT WIRING.
 * ITS ESPECIALTY IS THAT IT DISPLAYS YOUR ID CARD ON A CUTE DISPLAY
 * 2 CAPACITORS TO CONTROL FLICKERING ONES VALUE IS 10UF AND THE OTHER ONE IS 0.1UF.
 * ALSO SOME COOL STICKER ON PCB .
+* And it has two modes and id card and a qr code of my id
+* And a status bar
+* also it includes a buzzer
+* And two mxswitches.
+* there is a catch i m not including battery but it   has a battery and a module to charge the battery but all that is external and seperate to the perfboard.
+* 
 **IMAGES**
 *PCB EDITOR VIEW:
 <img width="567" height="633" alt="E-ID(PCB EDITOR)" src="https://github.com/user-attachments/assets/285d841f-cf72-479e-8809-3cc402fb8c91" />
