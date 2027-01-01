@@ -1,5 +1,6 @@
 # E-ID
-<img width="898" height="979" alt="E-ID(PCB)" src="https://github.com/user-attachments/assets/fb1caa05-4d05-4ef7-b495-60ea2f1a9ba1" />
+![Uploading E-ID(UPDATED 3D VIEW).jpg…]()
+
 
 
 **WHAT IS IT**
@@ -20,7 +21,8 @@
 * 
 **IMAGES**
 *PCB EDITOR VIEW:
-<img width="567" height="633" alt="E-ID(PCB EDITOR)" src="https://github.com/user-attachments/assets/285d841f-cf72-479e-8809-3cc402fb8c91" />
+<img width="578" height="703" alt="E-ID(UPDATED)" src="https://github.com/user-attachments/assets/70bb8b89-cb6c-4256-b8a1-613acc943104" />
+
 *SCHEMATICS:
 <img width="1251" height="731" alt="E-ID(sch pic)" src="https://github.com/user-attachments/assets/aeaea84d-985e-4e46-828c-b9b3b15a8b22" />
 *DRC ERRORS:
