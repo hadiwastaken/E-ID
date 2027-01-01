@@ -153,7 +153,7 @@ void setup() {
   pinMode(BUZZER, OUTPUT);
 
   tft.init(240, 240);
-  tft.setRotation(0);
+  tft.setRotation(2);
 
   beep(1000, 60);
   delay(80);
